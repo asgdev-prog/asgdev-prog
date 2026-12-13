@@ -6,6 +6,25 @@
 Аналитик данных с опытом автоматизации аналитических процессов, работы с реляционными базами данных и разработки инструментов поддержки принятия решений.
 
 Основные направления: анализ данных, BI, статистическое моделирование, автоматизация бизнес-процессов и прикладное машинное обучение.
+## Selected Projects
+
+### [Procurement Analytics System](https://github.com/asgdev-prog/procurement-analytics)
+
+Комплексная система закупочной аналитики с транзакционным ETL, PostgreSQL, контролем качества данных и интерактивным отчётом Power BI.
+
+[![Procurement Analytics Dashboard](https://raw.githubusercontent.com/asgdev-prog/procurement-analytics/main/bi/screenshots/overview.png)](https://github.com/asgdev-prog/procurement-analytics)
+
+- Обработка 307 464 входных записей в полном синтетическом сценарии.
+- ABC/XYZ-анализ, Supplier Scorecard, HHI, PPV и контроль бюджета.
+- 98 мер DAX и 6 интерактивных страниц Power BI.
+- 35 автоматизированных тестов и 835 успешных сравнений SQL-to-DAX.
+- Оптимизация аналитических SQL-запросов с использованием EXPLAIN ANALYZE.
+
+**Stack:** Python, PostgreSQL, SQL, pandas, NumPy, Power BI, Power Query, DAX, pytest.
+
+[Repository](https://github.com/asgdev-prog/procurement-analytics) · [Gallery](https://github.com/asgdev-prog/procurement-analytics#галерея) · [Release](https://github.com/asgdev-prog/procurement-analytics/releases/tag/v0.3.0-beta.1) · [Download PBIX](https://github.com/asgdev-prog/procurement-analytics/releases/download/v0.3.0-beta.1/procurement-analytics-0.3.0-beta.1.pbix)
+
+
 
 ## Technical stack
 
